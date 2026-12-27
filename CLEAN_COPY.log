@@ -1,0 +1,7 @@
+OK n=15 file=certificates/q15_152288.edges edges=152288 squares_checked=860160 square_hist={1: 224224, 3: 635936} degree_hist={8: 3950, 9: 16480, 10: 11084, 11: 1232, 12: 22} C4=0
+ALL VERIFIED
+OK n=15 file=certificates/q15_152288.spin edges=152288 squares_checked=860160 square_hist={1: 224224, 3: 635936} degree_hist={8: 3950, 9: 16480, 10: 11084, 11: 1232, 12: 22} C4=0
+ALL VERIFIED
+edges=152288 spin_score=152288 pairs_with_2plus_common=0 C4=0 PASS
+negative_controls=PASS (duplicate, non-cube, planted C4)
+start=152288 added=0 total=152288
